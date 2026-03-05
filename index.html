@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Quantify bus factor and knowledge concentration risks." />
+  <title>Knowledge Transfer Risk Scorecard</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Leadership</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "Knowledge Transfer Risk Scorecard", "description": "Quantify bus factor and knowledge concentration risks.", "category": "Leadership", "type": "scorecard", "criteria": [{"name": "Knowledge Transfer Risk impact fit", "weight": 5}, {"name": "SLO and error budget clarity", "weight": 4}, {"name": "Alert quality and signal-to-noise", "weight": 4}, {"name": "Runbook and escalation readiness", "weight": 3}, {"name": "Dependency resilience", "weight": 3}, {"name": "Rollback and recovery confidence", "weight": 4}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
